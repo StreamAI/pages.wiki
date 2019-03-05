@@ -1,5 +1,3 @@
-# Welcome to the pages wiki!
-
 # Summary
 
 - [Introduction](https://github.com/StreamAI/pages/blob/gh-pages/README.md)
