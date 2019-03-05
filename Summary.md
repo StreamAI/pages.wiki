@@ -1,5 +1,3 @@
-# Welcome to the pages wiki!
-
 # Summary
 
 - [Introduction](README.md)
